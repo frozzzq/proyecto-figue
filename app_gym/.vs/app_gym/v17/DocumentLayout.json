@@ -1,0 +1,288 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\veggj\\source\\repos\\app_gym\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5B5C7736-7CF9-4865-B75A-8C4647BAD175}|app_gym\\app_gym.csproj|c:\\users\\veggj\\source\\repos\\app_gym\\app_gym\\window4.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{5B5C7736-7CF9-4865-B75A-8C4647BAD175}|app_gym\\app_gym.csproj|solutionrelative:app_gym\\window4.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B5C7736-7CF9-4865-B75A-8C4647BAD175}|app_gym\\app_gym.csproj|C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\window4.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5B5C7736-7CF9-4865-B75A-8C4647BAD175}|app_gym\\app_gym.csproj|solutionrelative:app_gym\\window4.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B5C7736-7CF9-4865-B75A-8C4647BAD175}|app_gym\\app_gym.csproj|C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\window3.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{5B5C7736-7CF9-4865-B75A-8C4647BAD175}|app_gym\\app_gym.csproj|solutionrelative:app_gym\\window3.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B5C7736-7CF9-4865-B75A-8C4647BAD175}|app_gym\\app_gym.csproj|C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\window3.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5B5C7736-7CF9-4865-B75A-8C4647BAD175}|app_gym\\app_gym.csproj|solutionrelative:app_gym\\window3.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B5C7736-7CF9-4865-B75A-8C4647BAD175}|app_gym\\app_gym.csproj|C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\window1.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B5C7736-7CF9-4865-B75A-8C4647BAD175}|app_gym\\app_gym.csproj|solutionrelative:app_gym\\window1.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B5C7736-7CF9-4865-B75A-8C4647BAD175}|app_gym\\app_gym.csproj|C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\page3.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B5C7736-7CF9-4865-B75A-8C4647BAD175}|app_gym\\app_gym.csproj|solutionrelative:app_gym\\page3.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B5C7736-7CF9-4865-B75A-8C4647BAD175}|app_gym\\app_gym.csproj|C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\page3.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5B5C7736-7CF9-4865-B75A-8C4647BAD175}|app_gym\\app_gym.csproj|solutionrelative:app_gym\\page3.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B5C7736-7CF9-4865-B75A-8C4647BAD175}|app_gym\\app_gym.csproj|C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\page2.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{5B5C7736-7CF9-4865-B75A-8C4647BAD175}|app_gym\\app_gym.csproj|solutionrelative:app_gym\\page2.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B5C7736-7CF9-4865-B75A-8C4647BAD175}|app_gym\\app_gym.csproj|C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\page2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5B5C7736-7CF9-4865-B75A-8C4647BAD175}|app_gym\\app_gym.csproj|solutionrelative:app_gym\\page2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B5C7736-7CF9-4865-B75A-8C4647BAD175}|app_gym\\app_gym.csproj|C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\window1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5B5C7736-7CF9-4865-B75A-8C4647BAD175}|app_gym\\app_gym.csproj|solutionrelative:app_gym\\window1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B5C7736-7CF9-4865-B75A-8C4647BAD175}|app_gym\\app_gym.csproj|C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\window2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5B5C7736-7CF9-4865-B75A-8C4647BAD175}|app_gym\\app_gym.csproj|solutionrelative:app_gym\\window2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B5C7736-7CF9-4865-B75A-8C4647BAD175}|app_gym\\app_gym.csproj|C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\window2.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B5C7736-7CF9-4865-B75A-8C4647BAD175}|app_gym\\app_gym.csproj|solutionrelative:app_gym\\window2.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B5C7736-7CF9-4865-B75A-8C4647BAD175}|app_gym\\app_gym.csproj|C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\page1.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{5B5C7736-7CF9-4865-B75A-8C4647BAD175}|app_gym\\app_gym.csproj|solutionrelative:app_gym\\page1.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B5C7736-7CF9-4865-B75A-8C4647BAD175}|app_gym\\app_gym.csproj|C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\page1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5B5C7736-7CF9-4865-B75A-8C4647BAD175}|app_gym\\app_gym.csproj|solutionrelative:app_gym\\page1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B5C7736-7CF9-4865-B75A-8C4647BAD175}|app_gym\\app_gym.csproj|C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B5C7736-7CF9-4865-B75A-8C4647BAD175}|app_gym\\app_gym.csproj|solutionrelative:app_gym\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B5C7736-7CF9-4865-B75A-8C4647BAD175}|app_gym\\app_gym.csproj|C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5B5C7736-7CF9-4865-B75A-8C4647BAD175}|app_gym\\app_gym.csproj|solutionrelative:app_gym\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B5C7736-7CF9-4865-B75A-8C4647BAD175}|app_gym\\app_gym.csproj|C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\styles\\buttonstyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5B5C7736-7CF9-4865-B75A-8C4647BAD175}|app_gym\\app_gym.csproj|solutionrelative:app_gym\\styles\\buttonstyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Window4.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\Window4.xaml.cs",
+              "RelativeDocumentMoniker": "app_gym\\Window4.xaml.cs",
+              "ToolTip": "C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\Window4.xaml.cs",
+              "RelativeToolTip": "app_gym\\Window4.xaml.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAuwEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T04:56:01.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Window4.xaml",
+              "DocumentMoniker": "C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\Window4.xaml",
+              "RelativeDocumentMoniker": "app_gym\\Window4.xaml",
+              "ToolTip": "C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\Window4.xaml",
+              "RelativeToolTip": "app_gym\\Window4.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-26T04:54:32.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Window3.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\Window3.xaml.cs",
+              "RelativeDocumentMoniker": "app_gym\\Window3.xaml.cs",
+              "ToolTip": "C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\Window3.xaml.cs",
+              "RelativeToolTip": "app_gym\\Window3.xaml.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowGYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T18:02:36.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Window3.xaml",
+              "DocumentMoniker": "C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\Window3.xaml",
+              "RelativeDocumentMoniker": "app_gym\\Window3.xaml",
+              "ToolTip": "C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\Window3.xaml",
+              "RelativeToolTip": "app_gym\\Window3.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T17:58:03.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Window1.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\Window1.xaml.cs",
+              "RelativeDocumentMoniker": "app_gym\\Window1.xaml.cs",
+              "ToolTip": "C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\Window1.xaml.cs",
+              "RelativeToolTip": "app_gym\\Window1.xaml.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAUwDkAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T18:56:20.24Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ButtonStyles.xaml",
+              "DocumentMoniker": "C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\Styles\\ButtonStyles.xaml",
+              "RelativeDocumentMoniker": "app_gym\\Styles\\ButtonStyles.xaml",
+              "ToolTip": "C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\Styles\\ButtonStyles.xaml",
+              "RelativeToolTip": "app_gym\\Styles\\ButtonStyles.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T17:27:02.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Page1.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\Page1.xaml.cs",
+              "RelativeDocumentMoniker": "app_gym\\Page1.xaml.cs",
+              "ToolTip": "C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\Page1.xaml.cs",
+              "RelativeToolTip": "app_gym\\Page1.xaml.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAiwPYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T00:33:22.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Page1.xaml",
+              "DocumentMoniker": "C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\Page1.xaml",
+              "RelativeDocumentMoniker": "app_gym\\Page1.xaml",
+              "ToolTip": "C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\Page1.xaml",
+              "RelativeToolTip": "app_gym\\Page1.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-15T21:00:12.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Window2.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\Window2.xaml.cs",
+              "RelativeDocumentMoniker": "app_gym\\Window2.xaml.cs",
+              "ToolTip": "C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\Window2.xaml.cs",
+              "RelativeToolTip": "app_gym\\Window2.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T05:45:29.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Window1.xaml",
+              "DocumentMoniker": "C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\Window1.xaml",
+              "RelativeDocumentMoniker": "app_gym\\Window1.xaml",
+              "ToolTip": "C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\Window1.xaml",
+              "RelativeToolTip": "app_gym\\Window1.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-23T18:45:23.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Page3.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\Page3.xaml.cs",
+              "RelativeDocumentMoniker": "app_gym\\Page3.xaml.cs",
+              "ToolTip": "C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\Page3.xaml.cs",
+              "RelativeToolTip": "app_gym\\Page3.xaml.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwCoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T18:44:43.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Page3.xaml",
+              "DocumentMoniker": "C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\Page3.xaml",
+              "RelativeDocumentMoniker": "app_gym\\Page3.xaml",
+              "ToolTip": "C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\Page3.xaml",
+              "RelativeToolTip": "app_gym\\Page3.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-23T18:25:55.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Window2.xaml",
+              "DocumentMoniker": "C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\Window2.xaml",
+              "RelativeDocumentMoniker": "app_gym\\Window2.xaml",
+              "ToolTip": "C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\Window2.xaml",
+              "RelativeToolTip": "app_gym\\Window2.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-13T05:18:03.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Page2.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\Page2.xaml.cs",
+              "RelativeDocumentMoniker": "app_gym\\Page2.xaml.cs",
+              "ToolTip": "C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\Page2.xaml.cs",
+              "RelativeToolTip": "app_gym\\Page2.xaml.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T00:42:04.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Page2.xaml",
+              "DocumentMoniker": "C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\Page2.xaml",
+              "RelativeDocumentMoniker": "app_gym\\Page2.xaml",
+              "ToolTip": "C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\Page2.xaml",
+              "RelativeToolTip": "app_gym\\Page2.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-16T00:40:52.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "app_gym\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\MainWindow.xaml",
+              "RelativeToolTip": "app_gym\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-08T03:33:03.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "app_gym\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\veggj\\source\\repos\\app_gym\\app_gym\\MainWindow.xaml.cs",
+              "RelativeToolTip": "app_gym\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T03:33:01.922Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
